@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #f4f6f9; color: #1a202c; line-height: 1.5; }
+.container { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
+.site-header { background: #0f172a; color: #fff; padding: 1.25rem 0; }
+.header-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.subtitle { color: #cbd5e1; font-size: 0.9rem; }
+.main-nav { display: flex; gap: 1rem; }
+.nav-link { color: #e2e8f0; text-decoration: none; font-weight: 600; padding: 0.4rem 0.75rem; border-radius: 6px; }
+.nav-link.active { background: #1e293b; color: #fff; }
+main { padding: 1.5rem 0; display: flex; flex-direction: column; gap: 1.5rem; }
+.controls-section, .detail-card { background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid #cbd5e1; }
+.query-form { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }
+.form-group { display: flex; flex-direction: column; gap: 0.35rem; flex: 1 1 220px; }
+input, select, button, .btn-link { min-height: 44px; padding: 0.5rem 1rem; font-size: 1rem; border-radius: 6px; }
+input, select { border: 1px solid #cbd5e1; }
+.input-error { border-color: #b91c1c; background: #fef2f2; }
+.field-error-msg { color: #991b1b; font-size: 0.85rem; font-weight: 600; }
+.form-actions { padding-top: 1.55rem; }
+.btn-primary, .btn-link { background: #1d4ed8; color: #fff; border: none; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.btn-secondary { background: #fff; color: #1e293b; border: 1px solid #cbd5e1; font-weight: 600; cursor: pointer; }
+.btn-retry { background: #fff; color: #991b1b; border: 2px solid #991b1b; font-weight: 600; cursor: pointer; margin-top: 0.5rem; }
+.status-box { padding: 1rem; border-radius: 8px; border-left: 6px solid #64748b; background: #fff; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; }
+.status-badge { font-size: 0.75rem; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 4px; background: #e2e8f0; }
+.status-loading { border-left-color: #0284c7; background: #f0f9ff; }
+.status-success { border-left-color: #15803d; background: #f0fdf4; }
+.status-empty { border-left-color: #b45309; background: #fffbeb; }
+.status-error { border-left-color: #b91c1c; background: #fef2f2; }
+.results-header { display: flex; justify-content: space-between; margin-bottom: 0.75rem; }
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.crypto-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 8px; padding: 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; }
+.crypto-card.is-favorite { border-color: #d97706; background: #fffdf7; }
+.crypto-header { display: flex; justify-content: space-between; align-items: center; }
+.crypto-price { font-size: 1.5rem; font-weight: 800; }
+.card-actions { display: flex; gap: 0.5rem; margin-top: auto; }
+.site-footer { background: #e2e8f0; padding: 1rem 0; margin-top: 2rem; font-size: 0.875rem; }
